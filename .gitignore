@@ -1,0 +1,7 @@
+__pycache__/
+build/
+dist/
+tg_config.json
+server_data.db
+config.json
+crash.log
